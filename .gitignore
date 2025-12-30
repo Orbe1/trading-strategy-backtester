@@ -1,0 +1,10 @@
+# Byte-compiled / optimized
+__pycache__/
+*.py[cod]
+
+# Local outputs
+results/
+
+# Virtual environments
+.venv/
+venv/
